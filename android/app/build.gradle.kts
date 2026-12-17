@@ -5,27 +5,25 @@ plugins {
 }
 
 android {
-    namespace = "com.example.app"
-    compileSdk = 35
-    ndkVersion = "27.0.12077973"
+    namespace = "com.example.sawtdarija"
+    compileSdk = flutter.compileSdkVersion
+    ndkVersion = flutter.ndkVersion
 
     compileOptions {
-        sourceCompatibility = JavaVersion.VERSION_17
-        targetCompatibility = JavaVersion.VERSION_17
+        sourceCompatibility = JavaVersion.valueOf("17")
+        targetCompatibility = JavaVersion.valueOf("17")
     }
 
-    kotlin {
-        compilerOptions {
-            jvmTarget = org.jetbrains.kotlin.gradle.dsl.JvmTarget.VERSION_17
-        }
+    kotlinOptions {
+        jvmTarget = "17"
     }
 
     defaultConfig {
-        applicationId = "com.example.app"
-        minSdk = 21
-        targetSdk = 35
-        versionCode = 1
-        versionName = "1.0"
+        applicationId = "com.example.sawtdarija"
+        minSdk = flutter.minSdkVersion
+        targetSdk = flutter.targetSdkVersion
+        versionCode = flutter.versionCode
+        versionName = flutter.versionName
     }
 
     buildTypes {
